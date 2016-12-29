@@ -8,7 +8,7 @@ Since it did not work with apt install npm, (it got an old version of nodejs). I
 `sudo apt install -y git build-essential libssl-dev npm`  
 Log out and in again.  
 `#Install nodejs, newest version`  
-`nmv install node`  
+`nvm install node`  
 `#Get openKB, install and start it`  
 `git clone https://github.com/mrvautin/openKB.git && cd openKB`  
 `npm install`  
